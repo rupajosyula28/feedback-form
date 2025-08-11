@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Feedback Form</title>
+<link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Customer Feedback Form</h2>
+
+    <form>
+        <!-- Name -->
+        <label for="first-name">Name *</label>
+        <div class="name-fields">
+            <input type="text" id="first-name" placeholder="First" required>
+            <input type="text" placeholder="Last" required>
+        </div>
+
+        <!-- Email -->
+        <label for="email">Email *</label>
+        <input type="email" id="email" required>
+
+        <label>Your Experience *</label>
+        <div class="star-rating">
+            <input type="radio" id="star5" name="rating" value="5"><label for="star5">★</label>
+            <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+            <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+            <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+            <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+        </div>
+        <small>Overall, how would you rate your experience with us?</small>
+
+        <!-- Satisfaction Table -->
+        <label>How satisfied are you with *</label>
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unsatisfied</th>
+                <th>Unsatisfied</th>
+                <th>Neutral</th>
+                <th>Satisfied</th>
+                <th>Very Satisfied</th>
+            </tr>
+            <tr>
+                <td>Purchase</td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+                <td><input type="radio" name="purchase"></td>
+            </tr>
+            <tr>
+                <td>Service</td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+                <td><input type="radio" name="service"></td>
+            </tr>
+            <tr>
+                <td>Company Overall</td>
+                <td><input type="radio" name="company"></td>
+                <td><input type="radio" name="company"></td>
+                <td><input type="radio" name="company"></td>
+                <td><input type="radio" name="company"></td>
+                <td><input type="radio" name="company"></td>
+            </tr>
+        </table>
+
+        <!-- Likely Table -->
+        <label>How likely are you to *</label>
+        <table>
+            <tr>
+                <th></th>
+                <th>Very Unlikely</th>
+                <th>Unlikely</th>
+                <th>Neutral</th>
+                <th>Likely</th>
+                <th>Very Likely</th>
+            </tr>
+            <tr>
+                <td>Buy from us again</td>
+                <td><input type="radio" name="buy-again"></td>
+                <td><input type="radio" name="buy-again"></td>
+                <td><input type="radio" name="buy-again"></td>
+                <td><input type="radio" name="buy-again"></td>
+                <td><input type="radio" name="buy-again"></td>
+            </tr>
+            <tr>
+                <td>Recommend our product to others</td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+                <td><input type="radio" name="recommend-product"></td>
+            </tr>
+            <tr>
+                <td>Recommend our company to others</td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+                <td><input type="radio" name="recommend-company"></td>
+            </tr>
+        </table>
+
+        <!-- Comments -->
+        <label for="comments">Additional comments or suggestions</label>
+        <textarea id="comments"></textarea>
+
+        <!-- Submit -->
+        <button type="submit" class="submit-btn">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
